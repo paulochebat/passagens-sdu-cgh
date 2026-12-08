@@ -3,21 +3,50 @@
   "provider": "serpapi",
   "currency": "BRL",
   "adults": 1,
-
-  "route_a": ["SDU", "CGH"],
-  "route_b": ["CGH", "SDU"],
-
+  "route_a": [
+    "SDU",
+    "CGH"
+  ],
+  "route_b": [
+    "CGH",
+    "SDU"
+  ],
   "anchor_thursday": "2026-10-22",
   "anchor_route": "a",
-
   "outbound_weekday": "thursday",
   "return_offset_days": 4,
-
-  "start_date": "2026-12-17",
-  "horizon_weeks": 12,
-  "collect_mode": "both",
-
+  "start_date": "2027-01-14",
+  "horizon_weeks": 26,
+  "both_weeks": 0,
+  "tiers": {
+    "near_weeks": 8,
+    "near_every_days": 3,
+    "mid_weeks": 17,
+    "mid_every_days": 7,
+    "far_every_days": 7
+  },
+  "legs_weeks": 8,
+  "legs_every_days": 7,
+  "outbound_windows": [
+    {
+      "start": "17:00",
+      "end": "23:59"
+    }
+  ],
+  "return_windows": [
+    {
+      "start": "00:00",
+      "end": "06:59"
+    },
+    {
+      "start": "17:00",
+      "end": "23:59"
+    }
+  ],
+  "windows_label": {
+    "out": "quinta à noite (a partir das 17h)",
+    "ret": "segunda antes das 7h ou à noite (a partir das 17h)"
+  },
   "monthly_search_budget": 237,
-
   "sleep_between_calls_s": 1.5
 }
